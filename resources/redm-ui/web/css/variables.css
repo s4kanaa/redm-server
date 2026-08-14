@@ -1,0 +1,29 @@
+:root {
+
+    --color-background: rgba(18, 16, 13, 0.96);
+
+    --color-background-secondary: rgba(31, 27, 22, 0.96);
+
+    --color-border: rgba(255, 255, 255, 0.12);
+
+    --color-text: #eee8dc;
+
+    --color-text-muted: #aaa295;
+
+    --color-accent: #c69c6d;
+
+    --color-danger: #a94b43;
+
+    --color-success: #6f9b68;
+
+    --radius-small: 4px;
+
+    --radius-medium: 8px;
+
+    --shadow:
+        0 20px 60px rgba(0, 0, 0, 0.45);
+
+    --transition:
+        160ms ease;
+
+}
